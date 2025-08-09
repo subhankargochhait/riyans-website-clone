@@ -1,0 +1,135 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #000;
+  color: #fff;
+}
+.hero-section{
+    padding-top: 150px;
+    padding-left: 150px;
+}
+.heading{
+    color: white;
+    font-size: 30px;
+   font-family: "Noto Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 400;
+}
+
+
+.paragraph{
+    margin-top: 20px;
+    color: white;
+    font-size: 23px;
+    margin-bottom: 40px;
+}
+.btn{
+    padding-left: 40px;
+    padding-right: 40px;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    background-color: red;
+    color: white;
+}
+.brand{
+    height: 200px;
+    width: 1400px;
+    padding-bottom: 60px;
+}
+.quality{
+    display: flex;
+    justify-content: space-evenly;
+    margin-bottom: 80px;
+}
+.Best-rank{
+    text-align: center;
+}
+.rank1{
+    display: flex;
+    justify-content: space-evenly;
+    margin-bottom: 120px;
+}
+.rank1-h1{
+    color: red;
+    font-size: 50px;
+}
+.s-1{
+    background-color: aliceblue;
+    width: 500px;
+
+}
+.heading{
+  color: #ede9e9;
+  font-size: 2.5em;
+  margin-bottom: 20px;
+}
+
+.web-dev-section {
+  padding: 40px 20px;
+  text-align: center;
+  max-width: 1200px;
+  margin: auto;
+  margin-bottom: 100px;
+}
+
+.web-dev-section h1 {
+  color: #ff0000;
+  font-size: 2.5em;
+  margin-bottom: 20px;
+}
+
+.intro-text {
+  font-size: 1em;
+  line-height: 1.6;
+  color: #ccc;
+  margin-bottom: 50px;
+}
+
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+  gap: 20px;
+}
+
+.service-box {
+  padding: 20px;
+  border-radius: 5px;
+  min-height: 220px;
+}
+
+.service-box h3 {
+  font-size: 1.1em;
+  margin-bottom: 15px;
+  color: #fff;
+}
+
+.service-box p {
+  font-size: 0.95em;
+  color: #ccc;
+}
+
+.red {
+  background-color: #e60000;
+}
+
+.dark {
+  background-color: #1a1a1a;
+}
+.about_us{
+    display: flex;
+    justify-content: space-evenly;
+}
+.btn2{
+    background-color: red;
+    color: white;
+    font-size: 15px;
+    padding: 20px 20px 20px 20px;
+    border-radius: 50px;
+}
